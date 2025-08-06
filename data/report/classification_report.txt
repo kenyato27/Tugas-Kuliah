@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+       Buruk       0.97      0.97      0.97       160
+       Sehat       0.97      0.96      0.97       160
+  Semi-sehat       0.93      0.94      0.93       159
+
+    accuracy                           0.96       479
+   macro avg       0.96      0.96      0.96       479
+weighted avg       0.96      0.96      0.96       479
